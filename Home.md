@@ -2,4 +2,4 @@
 
 ## Terms
 
-[Template](guide/terms/guide)
+[Template](Terms-template)

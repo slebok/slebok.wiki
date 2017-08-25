@@ -25,7 +25,7 @@ TODO
 [superterm](file.md) \> [superterm](file.md) \> (this term)
 
 ## First Mention
-(some DBLP references here, or references into BibSLEIGH)
+(DOIs or links to BibSLEIGH)
 
 ## Known Instances
 (list of known instances here; may not apply)

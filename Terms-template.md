@@ -6,9 +6,13 @@ other relevant terms
 
 ## Definition
 ## Links
-[[Wikipedia](http://en.wikipedia.org/wiki/Type_conversion)]
-## Tags
-Types, Semantics, Languages
+* http://....
+
+## Meta
+* #tag1
+* #tag2
+* this relatedTo something
+
 
 * The current *Template* looks like this:
 # Entry Template for C&P (Term goes here)

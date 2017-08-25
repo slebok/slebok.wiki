@@ -1,7 +1,6 @@
-# Term page template
 
 ```
-# Entry name (abbreviation
+# Entry name (abbreviation)
 ## Also known as / Related to
 other relevant terms
 

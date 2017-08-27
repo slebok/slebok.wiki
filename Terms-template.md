@@ -6,7 +6,9 @@ other relevant terms
 
 ## Definition
 
-TODO 
+> (a short an catchy definition; preferably an incomplete sentence, so there is not full stop; additional explanations can be added on separate lines; leave the greater than, for nice indentation)
+
+(more explanation goes here)
 
 ## Links
 * http://....
@@ -26,6 +28,9 @@ TODO
 
 ## First Mention
 (DOIs or links to BibSLEIGH)
+
+## Recommended Reading
+(links to introductory lit or tutorial here)
 
 ## Known Instances
 (list of known instances here; may not apply)
